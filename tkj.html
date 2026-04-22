@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Digital - PPLG</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Warna background abu-abu sangat muda */
+        }
+        
+        /* Custom Background untuk Hero Section (Biru dengan overlay gambar samar) */
+        .bg-hero {
+            background: linear-gradient(rgba(37, 99, 235, 0.85), rgba(29, 78, 216, 0.9)), 
+                        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+        }
+
+        /* Custom striping pattern untuk Progress Bar */
+        .progress-striped {
+            background-image: linear-gradient(
+                45deg, 
+                rgba(255, 255, 255, 0.25) 25%, 
+                transparent 25%, 
+                transparent 50%, 
+                rgba(255, 255, 255, 0.25) 50%, 
+                rgba(255, 255, 255, 0.25) 75%, 
+                transparent 75%, 
+                transparent
+            );
+            background-size: 1rem 1rem;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <nav class="bg-[#1e293b] text-white px-6 py-4 flex justify-between items-center shadow-md">
+        <div class="flex items-center gap-2 font-bold text-lg tracking-wide">
+            <span class="text-blue-500"><i class="fa-solid fa-graduation-cap"></i></span> 
+            SMK DIGITAL
+        </div>
+        <div class="hidden md:flex gap-6 text-sm text-gray-300">
+            <a href="#" class="hover:text-white transition">Beranda</a>
+            <a href="#" class="hover:text-white transition">Visi Misi</a>
+            <a href="#" class="hover:text-white transition">Data Siswa</a>
+            <a href="#" class="hover:text-white transition flex items-center gap-1">Jurusan <i class="fa-solid fa-caret-down text-xs"></i></a>
+        </div>
+    </nav>
+
+    <header class="bg-hero text-center py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">PENGEMBANGAN PERANGKAT LUNAK DAN GIM</h1>
+            <p class="text-blue-100 text-sm md:text-base leading-relaxed">
+                Jurusan yang membekali peserta didik dengan pengetahuan, keterampilan, dan sikap unggul agar siap menjadi tenaga kompeten di bidang rekayasa perangkat lunak.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-10 px-4 grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <div class="lg:col-span-2 bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+            <h2 class="text-2xl font-bold mb-4 text-gray-900">Membangun Masa Depan Melalui Teknologi Jaringan</h2>
+            <p class="text-gray-600 mb-8 leading-relaxed text-sm">
+                Teknik Komputer dan Jaringan (TKJ) merupakan program keahlian yang mempelajari instalasi, konfigurasi, dan pengelolaan jaringan komputer secara menyeluruh, mulai dari perangkat keras, sistem operasi, hingga keamanan jaringan. Program ini bertujuan membekali siswa dengan pengetahuan, keterampilan, dan sikap profesional agar mampu bersaing di dunia industri teknologi informasi.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                <div class="flex items-start gap-4">
+                    <div class="p-4 bg-blue-50 border border-blue-100 text-blue-600 rounded-xl text-xl">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900 mb-1">Network Engineering</h3>
+                        <p class="text-xs text-gray-500 leading-relaxed">Menguasai instalasi dan konfigurasi jaringan LAN, WAN, serta pengelolaan perangkat jaringan seperti router dan switch.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="p-4 bg-green-50 border border-green-100 text-green-600 rounded-xl text-xl">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900 mb-1">System Administration</h3>
+                        <p class="text-xs text-gray-500 leading-relaxed">Mempelajari pengelolaan server, sistem operasi (Linux/Windows), serta keamanan dan monitoring jaringan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="font-bold text-xl mb-4 text-gray-900">Fasilitas Unggulan</h3>
+            <ul class="divide-y divide-gray-100">
+                <li class="py-4 flex justify-between items-center text-sm text-gray-700">
+                    Laboratorium Komputer & Jaringan
+                    <span class="bg-blue-600 text-white text-[10px] px-3 py-1 rounded-full font-semibold tracking-wide">2 Lab</span>
+                </li>
+                <li class="py-4 flex justify-between items-center text-sm text-gray-700">
+                    Akses High Speed Internet 
+                    <span class="bg-blue-600 text-white text-[10px] px-3 py-1 rounded-full font-semibold tracking-wide">Full WiFi</span>
+                </li>
+                <li class="py-4 flex justify-between items-center text-sm text-gray-700">
+                    Sertifikasi Industri (Oracle/Microsoft) 
+                    <span class="bg-blue-600 text-white text-[10px] px-3 py-1 rounded-full font-semibold tracking-wide">Voucher Tersedia</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="space-y-6">
+            
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                <div class="bg-[#1e293b] text-white text-center py-4 font-bold text-sm tracking-wide">
+                    Status Pendaftaran
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between text-sm font-bold text-gray-800 mb-2">
+                        <span>Kuota Terisi</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-3 mb-6 overflow-hidden border border-gray-200">
+                        <div class="bg-blue-600 h-3 rounded-full progress-striped w-[90%]"></div>
+                    </div>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 px-4 rounded text-sm mb-3 transition shadow-sm">
+                        DAFTAR SEKARANG
+                    </button>
+                    <button class="w-full bg-gray-50 hover:bg-gray-100 text-gray-500 border border-gray-200 font-medium py-2.5 px-4 rounded text-sm flex justify-center items-center gap-2 transition">
+                        <br>
+                     <a href="tgs2.html" class="btn btn-outline-primary text-end">Kembali</a>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-4">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Siswa Belajar" class="w-full h-40 object-cover rounded-lg mb-4">
+                <p class="text-gray-600 text-xs italic mb-3 leading-relaxed">
+                    "Belajar di PPLG SMK Digital membuka wawasan saya tentang dunia startup teknologi."
+                </p>
+                <p class="text-gray-900 font-bold text-xs">
+                    - Ahmad, Alumni 2024
+                </p>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="bg-[#1e293b] text-center text-gray-400 py-6 text-xs mt-8">
+        © 2026 SMK DIGITAL. Seluruh Hak Cipta Dilindungi.
+    </footer>
+
+</body>
+</html>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
